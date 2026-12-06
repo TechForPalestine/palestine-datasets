@@ -24886,5 +24886,23 @@
     "ext_press_killed_cum": 263,
     "ext_killed": 3,
     "ext_injured": 7
+  },
+  {
+    "report_date": "2026-12-06",
+    "report_source": "mohtel",
+    "report_period": 24,
+    "killed_cum": 74812,
+    "injured": 9,
+    "injured_cum": 176432,
+    "ext_killed_cum": 74812,
+    "ext_injured_cum": 176432,
+    "ext_killed_children_cum": 21976,
+    "ext_killed_women_cum": 12500,
+    "ext_massacres_cum": 12000,
+    "ext_civdef_killed_cum": 149,
+    "ext_med_killed_cum": 1723,
+    "ext_press_killed_cum": 263,
+    "ext_killed": 0,
+    "ext_injured": 9
   }
 ]
