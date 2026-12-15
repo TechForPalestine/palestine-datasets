@@ -144,4 +144,22 @@ export const keyEvents: KeyEvent[] = [
     detail:
       "After Hezbollah fires on Israel during the US-Israel war on Iran, Israel strikes across Lebanon, including Beirut.",
   },
+  {
+    date: "2026-11-12",
+    title: "Nasser Hospital struck",
+    detail:
+      "A strike on the surgical wing of Khan Younis's Nasser Hospital kills six people, including a surgeon and a child.",
+  },
+  {
+    date: "2026-11-27",
+    title: "MSF staff killed",
+    detail:
+      "A drone strike at a Doctors Without Borders (MSF) clinic in Gaza City kills two of its staff.",
+  },
+  {
+    date: "2026-12-02",
+    title: "Winter floods",
+    detail:
+      "Heavy rains in November and December damage over 40,000 shelters and kill civilians, including a child who drowned near Khan Younis.",
+  },
 ];
