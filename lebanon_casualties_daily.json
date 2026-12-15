@@ -2226,5 +2226,95 @@
     "injured_cum": 29016,
     "killed_cum_reported": 4362,
     "injured_cum_reported": 12378
+  },
+  {
+    "report_date": "2026-09-07",
+    "report_source": "moph_lb",
+    "report_period": 24,
+    "phase": 2,
+    "killed_cum": 8428,
+    "injured_cum": 29040,
+    "killed_cum_reported": 4381,
+    "injured_cum_reported": 12402
+  },
+  {
+    "report_date": "2026-09-10",
+    "report_source": "moph_lb",
+    "report_period": 72,
+    "phase": 2,
+    "killed_cum": 8430,
+    "injured_cum": 29044,
+    "killed_cum_reported": 4383,
+    "injured_cum_reported": 12406
+  },
+  {
+    "report_date": "2026-09-17",
+    "report_source": "moph_lb",
+    "report_period": 168,
+    "phase": 2,
+    "killed_cum": 8433,
+    "injured_cum": 29045,
+    "killed_cum_reported": 4386,
+    "injured_cum_reported": 12407
+  },
+  {
+    "report_date": "2026-09-25",
+    "report_source": "moph_lb",
+    "report_period": 192,
+    "phase": 2,
+    "killed_cum": 8433,
+    "injured_cum": 29051,
+    "killed_cum_reported": 4386,
+    "injured_cum_reported": 12413
+  },
+  {
+    "report_date": "2026-10-10",
+    "report_source": "moph_lb",
+    "report_period": 360,
+    "phase": 2,
+    "killed_cum": 8433,
+    "injured_cum": 29062,
+    "killed_cum_reported": 4386,
+    "injured_cum_reported": 12424
+  },
+  {
+    "report_date": "2026-10-11",
+    "report_source": "moph_lb",
+    "report_period": 24,
+    "phase": 2,
+    "killed_cum": 8434,
+    "injured_cum": 29062,
+    "killed_cum_reported": 4387,
+    "injured_cum_reported": 12424
+  },
+  {
+    "report_date": "2026-10-12",
+    "report_source": "moph_lb",
+    "report_period": 24,
+    "phase": 2,
+    "killed_cum": 8436,
+    "injured_cum": 29062,
+    "killed_cum_reported": 4389,
+    "injured_cum_reported": 12424
+  },
+  {
+    "report_date": "2026-10-30",
+    "report_source": "moph_lb",
+    "report_period": 432,
+    "phase": 2,
+    "killed_cum": 8436,
+    "injured_cum": 29066,
+    "killed_cum_reported": 4389,
+    "injured_cum_reported": 12428
+  },
+  {
+    "report_date": "2026-11-05",
+    "report_source": "moph_lb",
+    "report_period": 144,
+    "phase": 2,
+    "killed_cum": 8437,
+    "injured_cum": 29067,
+    "killed_cum_reported": 4390,
+    "injured_cum_reported": 12429
   }
 ]
