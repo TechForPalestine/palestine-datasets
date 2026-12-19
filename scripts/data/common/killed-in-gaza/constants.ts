@@ -22,6 +22,7 @@ export const canonicalUpdateCommits = [
   "4e95d05d79fffe232d7e551a89e3913199addf46", // 8: July 2025 (IBC)
   "68a207a49227514b0822f8816add4415718ec172", // 9: August 2025 (IBC)
   "a9fc873e39a8cbedc04e84098d0f4960c64807a5", // 10: July 2026 (IBC)
+  "4bbd1fc303faabf526d74d2debd8b207e7b10ddb", // 11: December 2026 (IBC v1.0)
 ];
 
 export const updateDates = [
@@ -35,6 +36,7 @@ export const updateDates = [
   { number: 8, on: "2025-07-21", includesUntil: "2025-07-15" },
   { number: 9, on: "2025-08-17", includesUntil: "2025-07-31" },
   { number: 10, on: "2026-07-27", includesUntil: "2026-05-07" },
+  { number: 11, on: "2026-12-19", includesUntil: "2026-11-25" },
 ];
 
 export const updateLinks = [
@@ -48,6 +50,7 @@ export const updateLinks = [
   "https://data.techforpalestine.org/updates/killed-in-gaza-update-2025-07-15/",
   "https://data.techforpalestine.org/updates/killed-in-gaza-update-2025-08-17/",
   "https://data.techforpalestine.org/updates/killed-in-gaza-update-2026-07-27/",
+  "https://data.techforpalestine.org/updates/killed-in-gaza-update-2026-12-19/",
 ];
 
 export type ExistingRecord = {
