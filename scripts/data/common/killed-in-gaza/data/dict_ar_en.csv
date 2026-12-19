@@ -27,6 +27,7 @@ ar,en
 آية,aya
 آية,ayah
 آيةالله,ayatollah
+آيتن,aiten
 آيسل,aisal
 آيسل,aysel
 آيلا,aila
@@ -259,6 +260,7 @@ ar,en
 ابتهال,ibtihal
 ابرار,abrar
 ابراهيم,ibrahim
+ابراهيميم,ibrahim
 ابرهيم,abrhaiam
 ابريص,ibreis
 ابريك,ibraik
@@ -496,6 +498,7 @@ ar,en
 ابوسمعان,abu-samaan
 ابوسنان,abu-sinan
 ابوسنجر,abu sanjar
+ابوسنيمه,abu sneima
 ابوسويلم,abu-swailem
 ابوسيدو,abu-sido
 ابوسيف,saif
@@ -572,6 +575,7 @@ ar,en
 ابوعامر,abu amer
 ابوعبدو,abdo
 ابوعبيد,abu obeid
+ابوعبيدابوسمره,abu obeid abu samra
 ابوعجمي,abu ajami
 ابوعجوه,abu ajwa
 ابوعدوان,abu udwan
@@ -663,6 +667,7 @@ ar,en
 ابولحيه,abu lahiya
 ابولطيفة,abu latifa
 ابولطيفه,abu latifa
+ابولغد,abu lughd
 ابولوز,abu louz
 ابولولي,abu louli
 ابوليله,abu layla
@@ -678,6 +683,7 @@ ar,en
 ابومراحيل,abu marahil
 ابومراد,abu murad
 ابومرزوق,abu marzouk
+ابومرق,abu marq
 ابومريم,abu mariam
 ابومزيد,abu mazid
 ابومساعد,abu mousaed
@@ -748,6 +754,7 @@ ar,en
 ابويونس,abu younis
 ابي,obi
 اثار,athar
+اجباره,ajbara
 اجبيل,ijbail
 اجديع,ajdei
 اجلال,ijlal
@@ -755,6 +762,7 @@ ar,en
 اجميعه,ijmia
 اجنادين,ajnadin
 اجنيد,ajnaid
+اجهير,ajheir
 اجوان,ajwan
 اجويد,ajweed
 احترام,ihtiram
@@ -823,6 +831,7 @@ ar,en
 ازويد,izweid
 ازيد,azyed
 اسالم,salim
+اسام,osam
 اسامة,osama
 اسامه,osama
 اسبيتان,isbeitan
@@ -919,6 +928,7 @@ ar,en
 افتيحه,iftiha
 افراح,afrah
 افريج,afrej
+افرينه,afrina
 افسيفس,afsifes
 افطيمه,aftaima
 افكار,afkar
@@ -928,6 +938,7 @@ ar,en
 اقصيعة,iqseya
 اقصيعه,iqseya
 اقطيفان,iqtifan
+اقعيس,aqeis
 اقليم,iqlim
 اكتمال,iktimal
 اكتيع,iktia
@@ -1060,6 +1071,7 @@ ar,en
 البربري,al-barbari
 البردويل,al-bardawil
 البرديني,al-bardeini
+البرس,al-bars
 البرش,al-barsh
 البرعاوي,al-barawi
 البرعصي,al-barasi
@@ -1188,6 +1200,7 @@ ar,en
 الجرو,al-jarw
 الجريسي,al-juraisi
 الجزار,al-jazzar
+الجطلى,al-jatli
 الجعب,al-jaab
 الجعبري,al-jabari
 الجعبير,al-jabir
@@ -1322,6 +1335,7 @@ ar,en
 الخروبي,al-khroubi
 الخريبي,al-khuraibi
 الخزندار,al-khazindar
+الخضر,al-khidr
 الخضري,al-khudari
 الخطيب,al-khatib
 الخليلي,al-khalili
@@ -1340,6 +1354,7 @@ ar,en
 الخيري,al-khairy
 الخيسي,al-khaisi
 الداعور,al-daour
+الداقور,al-daqour
 الدالي,al-dali
 الداموني,al-damouni
 الداهودي,al-dahoudi
@@ -1407,6 +1422,7 @@ ar,en
 الدماغ,al-dammagh
 الدمياطي,al-dumyati
 الدن,al-dan
+الدنس,al-danas
 الدنف,al-danaf
 الدهدار,al-dahdar
 الدهشان,al-dahshan
@@ -1625,6 +1641,7 @@ ar,en
 السواركه,al-sawarka
 السوافيري,al-sawafiri
 السوده,al-souda
+السوري,al-souri
 السوسي,al-sousi
 السوطري,al-sutri
 السويركي,al-sweirki
@@ -1734,6 +1751,7 @@ ar,en
 الصوص,al-sous
 الصوفي,al-sufi
 الصوير,al-suweir
+الصيايحه,al-sayayha
 الصيداوي,al-sidawi
 الصيرفي,al-sairafi
 الصيفي,al-saifi
@@ -1756,6 +1774,7 @@ ar,en
 الطرشاوي,al-tarshawi
 الطرشه,al-tarsha
 الطرطور,al-tartur
+الطرفاوي,al-tarfawi
 الطرهوني,al-tarhuni
 الطريفي,al-tarifi
 الطريني,al-turini
@@ -2001,6 +2020,7 @@ ar,en
 الفقيه,al-faqih
 الفلا,al-fala
 الفليت,al-fleit
+الفنيصي,al-fneisi
 الفول,al-foul
 الفيته,al-fita
 الفيراني,al-fairani
@@ -2026,6 +2046,7 @@ ar,en
 القدرة,al-qudra
 القدره,al-qudra
 القدس,al-quds
+القدسي,al-qudsi
 القدوة,al-qudwa
 القدوس,qaddous
 القديرات,al-qudairat
@@ -2074,6 +2095,7 @@ ar,en
 القهوجي,al-qahwaji
 القواس,al-qawwas
 القواسمي,al-qawasmi
+القواليشي,al-qawalishi
 القوقا,al-qouqa
 القولق,al-qulaq
 القوي,qawi
@@ -2235,6 +2257,7 @@ ar,en
 المكارم,al-makarem
 المكان,alamakan
 المكاوي,al-makkawi
+الملا,al-mulla
 الملاحي,al-millahi
 الملالحه,al-malaha
 الملح,al-malah
@@ -2377,6 +2400,7 @@ ar,en
 الواوي,al-wawi
 الوحيدي,al-whaidi
 الوخيري,al-wakhairi
+الودود,al-wadoud
 الوديدي,al-wdeidi
 الوديه,al-wadiya
 الور,al-war
@@ -2591,6 +2615,7 @@ ar,en
 بريعم,breim
 بريك,breik
 بريكه,breika
+بزهات,bazhat
 بسام,bassam
 بستان,bustan
 بسمان,basman
@@ -2619,8 +2644,10 @@ ar,en
 بشيره,bashira
 بصل,basal
 بصله,basala
+بصير,basir
 بطاح,battah
 بطن,baten
+بطنيجي,batneiji
 بطنين,batnein
 بطيحان,butaihan
 بطين,bateen
@@ -2648,6 +2675,7 @@ ar,en
 بليغ,baligh
 بليمه,bleima
 بليمي,blimi
+بليمين,bleimin
 بن,bin
 بنات,banat
 بنال,banal
@@ -2694,6 +2722,7 @@ ar,en
 بيومي,bayoumi
 تاج,taj
 تاح,tah
+تاري,tari
 تاكت,takat
 تالا,tala
 تالة,tala
@@ -2728,6 +2757,7 @@ ar,en
 تقوى,taqwa
 تقى,tuqa
 تقي,tuqa
+تكريم,takrim
 تكونة,takona
 تكونه,takona
 تكوين,takween
@@ -2741,6 +2771,7 @@ ar,en
 تمره,tamra
 تميم,tamim
 تنيره,tanira
+تهار,tahar
 تهامي,tuhami
 تهاني,tahani
 توجان,tujan
@@ -2760,11 +2791,13 @@ ar,en
 تيمالله,taymallah
 تيمة,taima
 تيمه,taima
+تييم,teem
 ثائر,thaer
 ثائر,thaer
 ثابت,thabet
 ثارى,thari
 ثاري,thari
+ثبات,thabat
 ثروة,tharwa
 ثروت,tharwat
 ثريا,thuraya
@@ -2841,6 +2874,7 @@ ar,en
 جلو,jalo
 جلود,jalloud
 جليبيب,julaybib
+جليجل,jlejel
 جليدان,jlidan
 جليلة,jleila
 جليله,jleila
@@ -2984,6 +3018,8 @@ ar,en
 حرز,hirz
 حرزالله,hirzallah
 حريص,harees
+حريه,hurriya
+حزيمه,hazima
 حزين,hazeen
 حسام,hossam
 حسامالدين,hossam-el-din
@@ -3040,6 +3076,7 @@ ar,en
 حلوب,haloub
 حلوة,hilwa
 حلوق,halluq
+حلوم,hallum
 حلوه,hilwa
 حليب,hleib
 حليسي,halisi
@@ -3203,6 +3240,7 @@ ar,en
 داليا,dalia
 دالية,dalia
 داليه,dalia
+دامس,dames
 دامو,damo
 دان,dan
 دانا,dana
@@ -3584,6 +3622,8 @@ ar,en
 ريفال,rifal
 ريفان,revan
 ريفانا,rivana
+ريلاس,rilas
+ريلان,rilan
 ريم,reem
 ريما,rima
 ريماس,rimas
@@ -3652,6 +3692,7 @@ ar,en
 زكية,zakiya
 زكيه,zakiya
 زلوم,zalloum
+زمر,zamar
 زمرده,zumurda
 زمزم,zamzam
 زملط,zamlat
@@ -3736,6 +3777,7 @@ ar,en
 سامية,samia
 ساميه,samia
 ساندي,sandy
+سانو,sano
 ساني,sani
 ساهر,saher
 ساهره,sahira
@@ -3865,6 +3907,7 @@ ar,en
 سماحه,samaha
 سمارة,samara
 سماره,samara
+سمان,samman
 سماهر,samaher
 سمحان,samhan
 سمر,samar
@@ -3972,6 +4015,7 @@ ar,en
 شاديه,shadia
 شارب,sharib
 شاربين,sharbin
+شافعي,shafei
 شاكر,shaker
 شام,sham
 شامخ,shamekh
@@ -3992,6 +4036,7 @@ ar,en
 شباط,shbat
 شبانه,shabana
 شبايك,shabayik
+شبراوي,shabrawi
 شبكات,shabakat
 شبكه,shabaka
 شبلاق,shablaq
@@ -4018,6 +4063,7 @@ ar,en
 شخيدم,shakhidam
 شداد,shaddad
 شدق,shadaq
+شديد,shadid
 شذا,shatha
 شذى,shatha
 شر,shar
@@ -4437,6 +4483,7 @@ ar,en
 عبدالغني,abdul-ghani
 عبدالفتاح,abdal-fattah
 عبدالقادر,abdul-qader
+عبدالقادركيلاني,abdel qadir kilani
 عبدالقرا,abdul-qara
 عبدالقرم,abdul-qurm
 عبدالكريم,abd
@@ -4450,6 +4497,7 @@ ar,en
 عبدالمظلوم,abdul-mazloum
 عبدالمعطى,abdalamuata
 عبدالمعطي,abdalamuaatai
+عبدالمعين,abdel muin
 عبدالملك,abdalamlk
 عبدالمنعم,abdalamunam
 عبدالمولى,abdul-mawla
@@ -4541,6 +4589,7 @@ ar,en
 عرندس,arandas
 عروة,urwa
 عروق,orouk
+عريب,areeb
 عريبان,ariban
 عريضه,arida
 عريف,arif
@@ -4913,6 +4962,7 @@ ar,en
 فضيله,fadila
 فضيه,fadiya
 فطاير,fatayer
+فطم,fatm
 فطوم,fattoum
 فطومه,fatouma
 فطيمة,fatima
@@ -5309,6 +5359,7 @@ ar,en
 ماهر,maher
 مايا,maya
 مايان,mayan
+مايسه,maysa
 مايله,maila
 مبارك,mubarak
 مباركه,mubaraka
@@ -5354,6 +5405,7 @@ ar,en
 محفوظة,mahfouza
 محفوظه,mahfouza
 محمد,mohammed
+محمدخير,mohammed khair
 محمدد,mohammed
 محمدداوود,muhammad daood
 محمدرياض,muhamdraiadh
@@ -5365,6 +5417,7 @@ ar,en
 محى,muhyi
 محي,muhyi
 محيالدين,mohieddin
+محيري,muheiri
 محيسن,muhaisin
 محيى,muhyi
 مختار,mukhtar
@@ -5412,12 +5465,14 @@ ar,en
 مرعي,marei
 مرفت,mervat
 مرفق,marfiq
+مرق,marq
 مرهف,murhaf
 مروان,marwan
 مروة,marwa
 مروه,marwa
 مروى,marwa
 مريا,maraia
+مريانا,mariana
 مريد,murid
 مريزيق,mraiziq
 مريش,mreish
@@ -5565,6 +5620,7 @@ ar,en
 مناح,manah
 منار,manar
 مناضل,munadil
+مناع,manna
 منال,manal
 منة,menna
 منةالله,munhallah
@@ -5582,6 +5638,7 @@ ar,en
 منصور,mansour
 منصورة,mansoura
 منصوره,mansoura
+منطلب,muntaleb
 منظومه,manzuma
 منعم,moneim
 منقذ,munqith
@@ -5608,6 +5665,7 @@ ar,en
 مها,maha
 مهاب,muhab
 مهاجر,muhajer
+مهاد,mehad
 مهادي,mahadi
 مهاني,mahani
 مهاوش,mahawish
@@ -5658,11 +5716,13 @@ ar,en
 ميسا,maysa
 ميساء,maysaa
 ميسر,muyassar
+ميسرا,maysara
 ميسرة,maysara
 ميسره,maysara
 ميسم,maysam
 ميسه,maysa
 ميسون,maysoun
+ميشيل,michel
 ميط,met
 ميلا,mila
 ميلاد,milad
@@ -5781,6 +5841,7 @@ ar,en
 نزير,nazir
 نزيه,nazih
 نزيهه,naziha
+نسائم,nasaem
 نسر,nasr
 نسرين,nisreen
 نسمان,nasman
@@ -5850,6 +5911,7 @@ ar,en
 نهال,nihal
 نهاية,nihaya
 نهايه,nihaya
+نهر,nahr
 نهرو,nehru
 نهلة,nahla
 نهله,nahla
@@ -5919,6 +5981,7 @@ ar,en
 هدايا,hadaya
 هداية,hidaya
 هدايه,hidaya
+هدبان,hadban
 هدة,hidda
 هدروس,hadrous
 هدنه,hudna
@@ -6017,6 +6080,7 @@ ar,en
 وردة,warda
 ورده,warda
 وردهاء,wardahaa
+وردهان,wardahan
 ورش,warsh
 ورود,wurud
 وزنه,wazna
@@ -6060,6 +6124,7 @@ ar,en
 يارين,yarin
 يازيجي,yaziji
 ياسر,yasser
+ياسما,yasma
 ياسمين,yasmin
 ياسمينة,yasmina
 ياسين,yassin
