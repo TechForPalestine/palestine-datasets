@@ -2,6 +2,18 @@ import { Database, type SQLQueryBindings } from "bun:sqlite";
 import { mkdirSync } from "fs";
 
 const DB_PATH = "dist/palestine-datasets.sqlite";
+const RELEASE_NOTES_PATH = "dist/release-notes.md";
+const DOWNLOAD_URL =
+  "https://github.com/TechForPalestine/palestine-datasets/releases/download/sqlite-latest/palestine-datasets.sqlite";
+
+const TABLES = [
+  "casualties_daily",
+  "west_bank_daily",
+  "killed_in_gaza",
+  "press_killed_in_gaza",
+  "infrastructure_damaged",
+  "_meta",
+];
 
 function collectKeys(rows: Record<string, unknown>[]): string[] {
   const keys = new Set<string>();
@@ -149,6 +161,41 @@ function writeMetadata(db: Database) {
   console.log(`  ✓ _meta`);
 }
 
+function countRows(db: Database, tableName: string): number {
+  const result = db
+    .query<{ n: number }, []>(`SELECT COUNT(*) AS n FROM "${tableName}"`)
+    .get();
+  return result?.n ?? 0;
+}
+
+// release body for the sqlite-latest GitHub release, with row counts read from
+// the built database so they never go stale
+async function writeReleaseNotes(db: Database) {
+  const builtOn = new Date().toISOString().slice(0, 10);
+  const rows = TABLES.map(
+    (t) => `| \`${t}\` | ${countRows(db, t).toLocaleString("en-US")} |`,
+  );
+
+  const body = [
+    "Daily SQLite export of all palestine-datasets JSON files.",
+    `Built: ${builtOn}`,
+    "",
+    "### Tables",
+    "| Table | Rows |",
+    "|-------|------|",
+    ...rows,
+    "",
+    "### Download",
+    "```sh",
+    `curl -L ${DOWNLOAD_URL} -o palestine-datasets.sqlite`,
+    "```",
+    "",
+  ].join("\n");
+
+  await Bun.write(RELEASE_NOTES_PATH, body);
+  console.log(`  ✓ ${RELEASE_NOTES_PATH}`);
+}
+
 async function main() {
   mkdirSync("dist", { recursive: true });
 
@@ -163,6 +210,7 @@ async function main() {
     await loadKilledInGaza(db);
     await loadInfrastructureDamaged(db);
     writeMetadata(db);
+    await writeReleaseNotes(db);
     console.log(`✅ ${DB_PATH}`);
   } finally {
     db.run("PRAGMA wal_checkpoint(TRUNCATE)");
